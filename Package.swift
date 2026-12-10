@@ -16,15 +16,15 @@ let libraryDirectory = environment["ALLBLUE_LIB_DIR"] ?? defaultLibraryDirectory
 
 let releaseTargets: [Target] = [
     // BEGIN ALLBLUE NATIVE HASHES
-    .binaryTarget(name: "ALLBlue", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-v0.2.11-apple-universal.xcframework.zip", checksum: "cf901731e8d4390af19bfa86494b397bd5a7e47c89f428315434210ced4fdd53"),
-    .binaryTarget(name: "ALLBlueHid", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-hid-v0.2.11-apple-universal.xcframework.zip", checksum: "e3e85c3de969c63d4b2cea1441846e20a287cb92d1121e4ea4257ab1aa33936b"),
-    .binaryTarget(name: "ALLBlueIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-v0.2.11-ios.xcframework.zip", checksum: "0a3e8b81a99ee96ab1482bde0c013f39827243b868a4d83449072b0d59b1220d"),
-    .binaryTarget(name: "ALLBlueWireless", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-wireless-v0.2.11-apple-universal.xcframework.zip", checksum: "c585fd338c2850be5ee8e2cd23662584d0a8ea0598506ad5d8a050c206e15624"),
-    .binaryTarget(name: "ALLBlueWirelessIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-wireless-v0.2.11-ios.xcframework.zip", checksum: "66f3a7b4d3eb53ee183f620165fb625010695eeda3f29017963d37b354715543"),
-    .binaryTarget(name: "ALLBlueBluetooth", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-bluetooth-v0.2.11-apple-universal.xcframework.zip", checksum: "7109dd87bfd7030eee88f27d4c1824f59354022dd9d8fac449a6406334938b59"),
-    .binaryTarget(name: "ALLBlueBluetoothIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-bluetooth-v0.2.11-ios.xcframework.zip", checksum: "c8eb1e1bba73c1cf570ea1496d75bd8510ff6654ef78f96646ea8441be187927"),
-    .binaryTarget(name: "ALLBlueNet", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-net-v0.2.11-apple-universal.xcframework.zip", checksum: "6af9e91b12cd0979a45eea5963a07d455a8a24ae4aa64f4cffa5b6753c84e7f1"),
-    .binaryTarget(name: "ALLBlueNetIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.2.11/allblue-net-v0.2.11-ios.xcframework.zip", checksum: "1c574db116911cb7e58167c95966dd56a80a0de8f75f18fe66d532940bd10521"),
+    .binaryTarget(name: "ALLBlue", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-v0.3.0-apple-universal.xcframework.zip", checksum: "0039a23dc8c37eafc7d321856ff83129adab2c6f88c9a30e42bcd5554e5769bd"),
+    .binaryTarget(name: "ALLBlueHid", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-hid-v0.3.0-apple-universal.xcframework.zip", checksum: "4ff683ea3c519bff17bfd256a9ef6a040d84c3f723755bcd153d46ea5233dcf0"),
+    .binaryTarget(name: "ALLBlueIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-v0.3.0-ios.xcframework.zip", checksum: "8a8d90dadda0e654a413b2824cfdaeac3cae14035069923c4f7f7368dac75159"),
+    .binaryTarget(name: "ALLBlueWireless", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-wireless-v0.3.0-apple-universal.xcframework.zip", checksum: "61e056317a171609448c9eb90dfc409e0fb2422bd6052720f6860a4ab6d1bbc4"),
+    .binaryTarget(name: "ALLBlueWirelessIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-wireless-v0.3.0-ios.xcframework.zip", checksum: "c0d5f3dc34a52fe56f1d2ce6671205b5edfcbd3abc4a03b091302dacaf4e3cb7"),
+    .binaryTarget(name: "ALLBlueBluetooth", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-bluetooth-v0.3.0-apple-universal.xcframework.zip", checksum: "49c7bdd37f331407238069f288ab22b4df5edb8b1e47191fe680a8d3f1ef2068"),
+    .binaryTarget(name: "ALLBlueBluetoothIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-bluetooth-v0.3.0-ios.xcframework.zip", checksum: "bb14565196190f662c27a5bc9689f5bbd3313b08f26a3ffbc861ae02da782c8e"),
+    .binaryTarget(name: "ALLBlueNet", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-net-v0.3.0-apple-universal.xcframework.zip", checksum: "5560ca877106a0e32d14e3cfad1705643013e558a4f8bcef04ae738a7ce85288"),
+    .binaryTarget(name: "ALLBlueNetIOS", url: "https://github.com/fewensa/allblue/releases/download/v0.3.0/allblue-net-v0.3.0-ios.xcframework.zip", checksum: "8ffe0aabf26737ad55bfaf5a6748783922e7d3e4a35e9cfc85e0dabb96a966d7"),
     // END ALLBLUE NATIVE HASHES
 ]
 
