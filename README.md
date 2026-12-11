@@ -1,8 +1,8 @@
 ![All Seas of Hardware I/O — Flying Fish, Sharktooth, Remora, Electric Eel and Dolphin](https://raw.githubusercontent.com/fewensa/allblue/main/docs/assets/allblue-banner.jpg)
 
-This repository mirrors published ALLBlue artifacts. Development and issue tracking live in [fewensa/allblue](https://github.com/fewensa/allblue). SwiftPM packages are at the repository root. Use `https://raw.githubusercontent.com/fewensa/allblue-release/main/maven` for Maven dependencies.
-
 # ALLBlue & ALLBlueHid (Swift 6)
+
+The [release mirror](https://github.com/fewensa/allblue-release) publishes SwiftPM packages at its root and Maven artifacts under [`maven/`](https://github.com/fewensa/allblue-release/tree/main/maven). Development and issue tracking live in [fewensa/allblue](https://github.com/fewensa/allblue).
 
 **All Seas of Hardware I/O** · BLE, Bluetooth Classic, USB, Serial, and Net, with standalone HID.
 
@@ -73,7 +73,7 @@ Add `allblue-release` to your `Package.swift` or Xcode **Package Dependencies** 
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/fewensa/allblue-release.git", from: "0.3.1"),
+    .package(url: "https://github.com/fewensa/allblue-release.git", from: "0.4.0"),
 ],
 targets: [
     .target(
