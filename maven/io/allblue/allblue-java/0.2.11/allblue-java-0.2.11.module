@@ -1,0 +1,85 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.allblue",
+    "module": "allblue-java",
+    "version": "0.2.11",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.2.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-java-0.2.11.jar",
+          "url": "allblue-java-0.2.11.jar",
+          "size": 94602,
+          "sha512": "93367825ffd1be60460f5f0ae54e818aae5d0d6adfa4edcae5b5dac4512a67d849871a006ed092d879f8855f27f1d561ec24f4cc5c01799133d0dc52ed3fc3a7",
+          "sha256": "04b7f4deec5509d395c1e2fd6744053490528c34005b4243d3a6cbae166d7ffc",
+          "sha1": "567ef78d79a413323efe2a8a31109c02a4644b08",
+          "md5": "0295e94b2b8a61ed833da234bd0a4d43"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-jni",
+          "version": {
+            "requires": "0.2.11"
+          }
+        },
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.2.11"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-java-0.2.11.jar",
+          "url": "allblue-java-0.2.11.jar",
+          "size": 94602,
+          "sha512": "93367825ffd1be60460f5f0ae54e818aae5d0d6adfa4edcae5b5dac4512a67d849871a006ed092d879f8855f27f1d561ec24f4cc5c01799133d0dc52ed3fc3a7",
+          "sha256": "04b7f4deec5509d395c1e2fd6744053490528c34005b4243d3a6cbae166d7ffc",
+          "sha1": "567ef78d79a413323efe2a8a31109c02a4644b08",
+          "md5": "0295e94b2b8a61ed833da234bd0a4d43"
+        }
+      ]
+    }
+  ]
+}

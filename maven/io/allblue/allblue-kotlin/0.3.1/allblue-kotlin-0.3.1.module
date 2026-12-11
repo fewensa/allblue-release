@@ -1,0 +1,131 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.allblue",
+    "module": "allblue-kotlin",
+    "version": "0.3.1",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "io.allblue",
+          "module": "allblue-hid",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-kotlin-0.3.1.jar",
+          "url": "allblue-kotlin-0.3.1.jar",
+          "size": 185871,
+          "sha512": "f09be101ff16f401dd8dca12d0bbef7d31225418c188edb5388fe626346ce5bcacf0f2e19057064f4b2c73adf3ed9f180eb3d69f449039a124f6ade01aacf5b9",
+          "sha256": "dea03db80e039205dfdeb7f079346b62fa2ef195d3d6d9c67404104c8bb63bd7",
+          "sha1": "6aed962b2f2a08c957c328fd41514f961d88363b",
+          "md5": "987013b3ab9411955b1d011dfd02885e"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.environment": "standard-jvm",
+        "org.gradle.jvm.version": 11,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime",
+        "org.jetbrains.kotlin.platform.type": "jvm"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-java",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "io.allblue",
+          "module": "allblue-hid",
+          "version": {
+            "requires": "0.3.1"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlinx",
+          "module": "kotlinx-coroutines-core",
+          "version": {
+            "requires": "1.10.2"
+          }
+        },
+        {
+          "group": "org.jetbrains.kotlin",
+          "module": "kotlin-stdlib",
+          "version": {
+            "requires": "2.0.21"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-kotlin-0.3.1.jar",
+          "url": "allblue-kotlin-0.3.1.jar",
+          "size": 185871,
+          "sha512": "f09be101ff16f401dd8dca12d0bbef7d31225418c188edb5388fe626346ce5bcacf0f2e19057064f4b2c73adf3ed9f180eb3d69f449039a124f6ade01aacf5b9",
+          "sha256": "dea03db80e039205dfdeb7f079346b62fa2ef195d3d6d9c67404104c8bb63bd7",
+          "sha1": "6aed962b2f2a08c957c328fd41514f961d88363b",
+          "md5": "987013b3ab9411955b1d011dfd02885e"
+        }
+      ]
+    }
+  ]
+}
