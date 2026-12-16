@@ -1,0 +1,85 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "io.allblue",
+    "module": "allblue-java",
+    "version": "0.4.4",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "8.14"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.4.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-java-0.4.4.jar",
+          "url": "allblue-java-0.4.4.jar",
+          "size": 94602,
+          "sha512": "f2defbfc11671f542a5496632355b9255ac95db4abd98349e5870d92f2706aee538005a00d4d71bcf5d9b5d3d5c99c4ef03c155d85b3c955c913b99211486863",
+          "sha256": "84bffcd0170a178658020cc0cba6f3d68923c29d884c7db38ec553a69bd6d141",
+          "sha1": "6fedf2fefda49ec8bf11babf7cb55ef3f422f91a",
+          "md5": "eadab204c3f3aaa999aff2bbe45d7e31"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 8,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "io.allblue",
+          "module": "allblue-jni",
+          "version": {
+            "requires": "0.4.4"
+          }
+        },
+        {
+          "group": "io.allblue",
+          "module": "allblue-api",
+          "version": {
+            "requires": "0.4.4"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "allblue-java-0.4.4.jar",
+          "url": "allblue-java-0.4.4.jar",
+          "size": 94602,
+          "sha512": "f2defbfc11671f542a5496632355b9255ac95db4abd98349e5870d92f2706aee538005a00d4d71bcf5d9b5d3d5c99c4ef03c155d85b3c955c913b99211486863",
+          "sha256": "84bffcd0170a178658020cc0cba6f3d68923c29d884c7db38ec553a69bd6d141",
+          "sha1": "6fedf2fefda49ec8bf11babf7cb55ef3f422f91a",
+          "md5": "eadab204c3f3aaa999aff2bbe45d7e31"
+        }
+      ]
+    }
+  ]
+}
